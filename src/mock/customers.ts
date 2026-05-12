@@ -1,4 +1,4 @@
-import { Customer } from '../types'
+import type { Customer } from '../types'
 
 export const customers: Customer[] = [
   { id: 'c1', name: 'João Martins', email: 'joao.martins@email.com', phone: '(11) 98888-2211', totalOrders: 6, lastPurchase: '2025-02-10' },

@@ -1,4 +1,4 @@
-import { Vehicle } from '../types'
+import type { Vehicle } from '../types'
 
 export const vehicles: Vehicle[] = [
   { id: 'v1', type: 'carro', brand: 'Volkswagen', model: 'Gol', year: 2018 },

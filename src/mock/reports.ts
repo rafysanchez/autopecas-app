@@ -1,4 +1,4 @@
-import { Report } from '../types'
+import type { Report } from '../types'
 
 export const reports: Report = {
   revenueByMonth: [

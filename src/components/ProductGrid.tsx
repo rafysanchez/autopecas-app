@@ -1,7 +1,7 @@
-import { Product } from '../types'
-import { ProductCard } from './ProductCard'
+import type { Product } from "../types";
+import { ProductCard } from "./ProductCard";
 
-type Props = { products: Product[] }
+type Props = { products: Product[] };
 
 export const ProductGrid = ({ products }: Props) => (
   <div className="grid product-grid">
@@ -9,4 +9,4 @@ export const ProductGrid = ({ products }: Props) => (
       <ProductCard key={product.id} product={product} />
     ))}
   </div>
-)
+);
