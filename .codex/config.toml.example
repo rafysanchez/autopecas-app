@@ -1,0 +1,24 @@
+# Copy the relevant block into `.codex/config.toml` for this project
+# or into `~/.codex/config.toml` for a global setup.
+# Keep only one active `[mcp_servers.n8n]` block.
+
+# Option 1: n8n exposed as a remote Streamable HTTP MCP server
+[mcp_servers.n8n]
+url = "https://your-n8n-mcp-endpoint"
+bearer_token_env_var = "N8N_MCP_TOKEN"
+startup_timeout_sec = 20
+tool_timeout_sec = 120
+enabled = true
+
+# Option 2: n8n exposed through a local STDIO MCP command
+# [mcp_servers.n8n]
+# command = "npx"
+# args = ["-y", "your-n8n-mcp-package"]
+# startup_timeout_sec = 20
+# tool_timeout_sec = 120
+# enabled = true
+
+# Optional environment variables for the STDIO server
+# [mcp_servers.n8n.env]
+# N8N_API_URL = "https://your-n8n-instance"
+# N8N_API_KEY = "replace-me"

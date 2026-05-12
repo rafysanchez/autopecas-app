@@ -1,0 +1,9 @@
+interface:
+  display_name: "n8n Automation"
+  short_description: "Inspect and operate n8n workflows through MCP."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "n8n"
+      description: "n8n MCP server"
